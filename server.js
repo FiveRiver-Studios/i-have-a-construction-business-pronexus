@@ -51,6 +51,12 @@ async function serveStatic(req, res, pathname) {
   let route = pathname;
   if (route === "/") {
     route = "/index.html";
+  } else if (route === "/about") {
+    route = "/about.html";
+  } else if (route === "/contact") {
+    route = "/contact.html";
+  } else if (route === "/careers") {
+    route = "/careers.html";
   } else if (route === "/bc-clean-homes-rebate") {
     route = "/bc-clean-homes-rebate.html";
   } else if (route === "/thank-you") {

@@ -1,9 +1,12 @@
 # ProNexus Construction website
 
-This is a small static site with a Node server that:
+This is a small multi-page site with a Node server that:
 
 - serves the homepage
-- serves a dedicated BC Clean Homes Rebate page
+- serves the About page
+- serves a BC Clean Homes Rebate add-on page
+- serves a Contact Us page
+- serves a Careers page
 - accepts lead submissions at `POST /api/leads`
 - stores submissions in `data/leads.ndjson`
 

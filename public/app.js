@@ -1,19 +1,25 @@
 async function submitLeadForm(form) {
   const status = form.querySelector("[data-form-status]");
   const submitButton = form.querySelector('button[type="submit"]');
+  const get = (name, fallback = "") => {
+    const field = form.elements.namedItem(name);
+    if (!field) return fallback;
+    if ("value" in field) return String(field.value || fallback);
+    return fallback;
+  };
 
   const payload = {
-    name: form.elements.name.value,
-    email: form.elements.email.value,
-    phone: form.elements.phone.value,
-    city: form.elements.city.value,
-    postalCode: form.elements.postalCode.value,
-    serviceInterest: form.elements.serviceInterest.value,
-    propertyType: form.elements.propertyType.value,
-    heatingSystem: form.elements.heatingSystem.value,
-    projectTimeline: form.elements.projectTimeline.value,
-    notes: form.elements.notes.value,
-    consent: form.elements.consent.checked,
+    name: get("name"),
+    email: get("email"),
+    phone: get("phone"),
+    city: get("city"),
+    postalCode: get("postalCode"),
+    serviceInterest: get("serviceInterest"),
+    propertyType: get("propertyType"),
+    heatingSystem: get("heatingSystem"),
+    projectTimeline: get("projectTimeline"),
+    notes: get("notes"),
+    consent: Boolean(form.elements.consent && form.elements.consent.checked),
     page: window.location.pathname,
   };
 

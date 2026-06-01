@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Us | Pronexus Construction</title>
+    <meta
+      name="description"
+      content="Contact ProNexus Construction by form or email to ask about restoration, renovation, new construction, or rebate add-on projects."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="topbar">
+      <div class="shell topbar__inner">
+        <a class="brand" href="/">
+          <div class="brand__mark" aria-hidden="true">P</div>
+          <div class="brand__name">
+            ProNexus Construction
+            <span>Kelowna and the Okanagan</span>
+          </div>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="/">Home</a>
+          <a href="/about">About</a>
+          <a href="/bc-clean-homes-rebate">BC Rebate Add-on</a>
+          <a href="/contact">Contact Us</a>
+          <a href="/careers">Careers</a>
+          <a class="btn btn--primary" href="#contact-form">Send Message</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero hero--page">
+        <div class="shell hero__grid hero__grid--page">
+          <div class="hero__copy">
+            <div class="eyebrow">Contact us</div>
+            <h1 class="page-title">Send your details online and our office will follow up by email.</h1>
+            <p class="lead">
+              Use this page for general questions, project inquiries, and BC Clean Homes Rebate add-on requests. The
+              public contact method is email-first, with no phone number shown on the website.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#contact-form">Open Contact Form</a>
+              <a class="btn btn--ghost" href="mailto:pronexusconstructions@yahoo.com">Email Us Directly</a>
+            </div>
+          </div>
+
+          <aside class="hero__visual hero__visual--page">
+            <div class="visual-card visual-card--light">
+              <div class="visual-card__eyebrow">Office contact</div>
+              <div class="visual-card__title">pronexusconstructions@yahoo.com</div>
+              <p class="visual-card__text">
+                Homeowners can submit the form below or email the office directly. Either way, the response comes
+                back through a simple follow-up process.
+              </p>
+            </div>
+            <div class="info-stack">
+              <div class="stack-row">
+                <span class="stack-row__label">Response style</span>
+                <span class="stack-row__value">By email</span>
+              </div>
+              <div class="stack-row">
+                <span class="stack-row__label">Service area</span>
+                <span class="stack-row__value">Kelowna and the Okanagan</span>
+              </div>
+              <div class="stack-row">
+                <span class="stack-row__label">Best for</span>
+                <span class="stack-row__value">Project questions and quote requests</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="contact-form">
+        <div class="shell">
+          <div class="section__head">
+            <div>
+              <div class="eyebrow">Send a message</div>
+              <h2>Tell us what you need and we’ll take it from there.</h2>
+            </div>
+            <p>Use this form for restoration, renovation, new construction, or rebate add-on questions.</p>
+          </div>
+
+          <div class="form-layout">
+            <aside class="form-aside">
+              <div class="form-aside__panel">
+                <div class="eyebrow">What to include</div>
+                <h3>A few details help us reply faster.</h3>
+                <ul class="checklist">
+                  <li>Your name and contact info</li>
+                  <li>The type of project you want to discuss</li>
+                  <li>Your city and a short note about the work</li>
+                  <li>Whether the inquiry includes rebate support</li>
+                </ul>
+              </div>
+
+              <div class="form-aside__panel form-aside__panel--dark">
+                <div class="eyebrow">Email</div>
+                <p class="aside-copy">
+                  Prefer email? Reach the office at
+                  <a href="mailto:pronexusconstructions@yahoo.com">pronexusconstructions@yahoo.com</a>.
+                </p>
+              </div>
+            </aside>
+
+            <div class="form-card">
+              <form data-lead-form>
+                <input type="hidden" name="city" value="Kelowna" />
+                <input type="hidden" name="serviceInterest" value="General construction contact" />
+                <input type="hidden" name="propertyType" value="Not applicable" />
+                <input type="hidden" name="heatingSystem" value="Not applicable" />
+                <input type="hidden" name="projectTimeline" value="As soon as possible" />
+
+                <div class="field-grid">
+                  <div class="field">
+                    <label for="name">Full name</label>
+                    <input id="name" name="name" autocomplete="name" required />
+                  </div>
+                  <div class="field">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" autocomplete="email" required />
+                  </div>
+                  <div class="field">
+                    <label for="phone">Phone</label>
+                    <input id="phone" name="phone" autocomplete="tel" required />
+                  </div>
+                  <div class="field">
+                    <label for="postalCode">Postal code</label>
+                    <input id="postalCode" name="postalCode" autocomplete="postal-code" />
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="notes">How can we help?</label>
+                  <textarea
+                    id="notes"
+                    name="notes"
+                    placeholder="Tell us what project you’re considering or what questions you have."
+                  ></textarea>
+                </div>
+
+                <label class="checkbox">
+                  <input id="consent" name="consent" type="checkbox" required />
+                  <span>I agree that ProNexus Construction may contact me about this request.</span>
+                </label>
+
+                <div class="form-status" data-form-status></div>
+                <button class="btn btn--primary btn--full" type="submit">Send Message</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="shell footer__inner">
+        <div>
+          <strong>ProNexus Construction</strong>
+          <div>Email-first contact for homeowners in Kelowna and the Okanagan.</div>
+        </div>
+        <div class="meta-list">
+          <span><a href="/">Home</a></span>
+          <span><a href="/about">About</a></span>
+          <span><a href="/bc-clean-homes-rebate">BC Rebate Add-on</a></span>
+          <span><a href="/careers">Careers</a></span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

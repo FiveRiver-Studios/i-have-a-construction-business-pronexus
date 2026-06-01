@@ -1,18 +1,18 @@
 :root {
   color-scheme: light;
-  --bg: #f4efe6;
+  --bg: #f3ede3;
   --bg-soft: rgba(255, 255, 255, 0.66);
   --surface: rgba(255, 255, 255, 0.88);
   --surface-strong: #ffffff;
-  --ink: #0f1f1c;
-  --muted: #54625f;
-  --muted-2: #6b7875;
-  --brand: #0f6b57;
-  --brand-deep: #0b4f41;
-  --gold: #d8a24a;
-  --line: rgba(15, 31, 28, 0.1);
-  --shadow: 0 28px 60px rgba(16, 31, 28, 0.12);
-  --shadow-soft: 0 12px 30px rgba(16, 31, 28, 0.08);
+  --ink: #111827;
+  --muted: #56606d;
+  --muted-2: #6c7480;
+  --brand: #1f3557;
+  --brand-deep: #16253d;
+  --gold: #c77b3e;
+  --line: rgba(17, 24, 39, 0.1);
+  --shadow: 0 28px 60px rgba(17, 24, 39, 0.12);
+  --shadow-soft: 0 12px 30px rgba(17, 24, 39, 0.08);
   --radius-xl: 32px;
   --radius-lg: 24px;
   --radius-md: 18px;
@@ -32,8 +32,8 @@ body {
   color: var(--ink);
   font-family: "Manrope", "Segoe UI", sans-serif;
   background:
-    radial-gradient(circle at 12% 10%, rgba(15, 107, 87, 0.14), transparent 30%),
-    radial-gradient(circle at 88% 18%, rgba(216, 162, 74, 0.16), transparent 26%),
+    radial-gradient(circle at 12% 10%, rgba(31, 53, 87, 0.14), transparent 30%),
+    radial-gradient(circle at 88% 18%, rgba(199, 123, 62, 0.16), transparent 26%),
     linear-gradient(180deg, #fbf8f2 0%, var(--bg) 100%);
   min-height: 100vh;
 }
@@ -72,9 +72,9 @@ img {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(244, 239, 230, 0.82);
+  background: rgba(243, 237, 227, 0.86);
   backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(15, 31, 28, 0.08);
+  border-bottom: 1px solid rgba(17, 24, 39, 0.08);
 }
 
 .topbar__inner {
@@ -101,8 +101,8 @@ img {
   border-radius: 18px;
   color: #fff;
   font-weight: 900;
-  background: linear-gradient(145deg, var(--brand) 0%, #108667 100%);
-  box-shadow: 0 14px 30px rgba(15, 107, 87, 0.28);
+  background: linear-gradient(145deg, var(--brand) 0%, #334b73 100%);
+  box-shadow: 0 14px 30px rgba(31, 53, 87, 0.28);
 }
 
 .brand__name {
@@ -155,7 +155,7 @@ img {
 .btn--dark {
   background: var(--brand);
   color: #fff;
-  box-shadow: 0 14px 32px rgba(15, 107, 87, 0.2);
+  box-shadow: 0 14px 32px rgba(31, 53, 87, 0.2);
 }
 
 .btn--primary:hover,
@@ -198,7 +198,7 @@ img {
   height: 22rem;
   right: -6rem;
   top: -4rem;
-  background: rgba(15, 107, 87, 0.08);
+  background: rgba(31, 53, 87, 0.08);
 }
 
 .hero::after {
@@ -206,7 +206,7 @@ img {
   height: 15rem;
   left: -5rem;
   bottom: -2rem;
-  background: rgba(216, 162, 74, 0.12);
+  background: rgba(199, 123, 62, 0.12);
 }
 
 .hero__grid {
@@ -227,7 +227,7 @@ img {
 .feature-card,
 .cta-banner {
   background: var(--surface);
-  border: 1px solid rgba(15, 31, 28, 0.08);
+  border: 1px solid rgba(17, 24, 39, 0.08);
   box-shadow: var(--shadow-soft);
 }
 
@@ -253,7 +253,7 @@ img {
   width: 16rem;
   height: 16rem;
   border-radius: 50%;
-  background: rgba(15, 107, 87, 0.08);
+  background: rgba(31, 53, 87, 0.08);
 }
 
 .hero__visual--page {
@@ -335,12 +335,12 @@ img {
 }
 
 .visual-card--accent {
-  background: linear-gradient(145deg, rgba(15, 107, 87, 1), rgba(14, 77, 65, 1));
+  background: linear-gradient(145deg, rgba(31, 53, 87, 1), rgba(22, 37, 61, 1));
   color: #fff;
   min-height: 12rem;
   display: grid;
   align-content: end;
-  box-shadow: 0 20px 44px rgba(15, 107, 87, 0.24);
+  box-shadow: 0 20px 44px rgba(31, 53, 87, 0.24);
 }
 
 .visual-card--light {
@@ -462,6 +462,9 @@ img {
 
 .info-card,
 .feature-card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
   border-radius: var(--radius-lg);
   padding: 1.2rem;
   transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease;
@@ -481,7 +484,7 @@ img {
   border-radius: 16px;
   display: grid;
   place-items: center;
-  background: rgba(15, 107, 87, 0.1);
+  background: rgba(31, 53, 87, 0.1);
   color: var(--brand);
   font-weight: 900;
   font-size: 1.1rem;
@@ -517,7 +520,7 @@ img {
 }
 
 .split__panel--highlight {
-  background: linear-gradient(145deg, rgba(15, 107, 87, 0.95), rgba(12, 73, 61, 0.98));
+  background: linear-gradient(145deg, rgba(31, 53, 87, 0.96), rgba(22, 37, 61, 0.99));
   color: #fff;
 }
 
@@ -542,7 +545,7 @@ img {
   width: 2rem;
   height: 2rem;
   border-radius: 999px;
-  background: rgba(15, 107, 87, 0.12);
+  background: rgba(31, 53, 87, 0.12);
   color: var(--brand);
   display: grid;
   place-items: center;
@@ -596,7 +599,7 @@ img {
   width: 7rem;
   height: 7rem;
   border-radius: 50%;
-  background: rgba(15, 107, 87, 0.06);
+  background: rgba(31, 53, 87, 0.06);
 }
 
 .feature-card__top {
@@ -629,7 +632,7 @@ img {
   border-radius: var(--radius-xl);
   padding: 1.35rem;
   background:
-    linear-gradient(145deg, rgba(15, 107, 87, 0.95), rgba(10, 59, 50, 0.99));
+    linear-gradient(145deg, rgba(31, 53, 87, 0.96), rgba(22, 37, 61, 0.99));
   color: #fff;
 }
 
@@ -670,7 +673,7 @@ img {
 }
 
 .form-aside__panel--dark {
-  background: linear-gradient(145deg, rgba(15, 107, 87, 0.96), rgba(10, 59, 50, 0.98));
+  background: linear-gradient(145deg, rgba(31, 53, 87, 0.96), rgba(22, 37, 61, 0.98));
   color: #fff;
 }
 
@@ -760,8 +763,8 @@ form {
 .field input:focus,
 .field select:focus,
 .field textarea:focus {
-  border-color: rgba(15, 107, 87, 0.55);
-  box-shadow: 0 0 0 4px rgba(15, 107, 87, 0.11);
+  border-color: rgba(31, 53, 87, 0.55);
+  box-shadow: 0 0 0 4px rgba(31, 53, 87, 0.11);
 }
 
 .checkbox {

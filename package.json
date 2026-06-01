@@ -1,0 +1,9 @@
+{
+  "name": "pronexus-construction-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pronexus Construction website with BC Clean Homes Rebate page and lead intake form.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
